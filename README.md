@@ -39,6 +39,6 @@ Add the following entries to the existing `plugins` array in your global `openco
 
 ## Usage
 
-Requires [OpenCode Quota](https://github.com/slkiser/opencode-quota). The compact UI reads its provider snapshots, shows the remaining percentage and reset time, and links to the full report. Labels and reset times are formatted in Russian.
+Requires [OpenCode Quota](https://github.com/slkiser/opencode-quota) listed before this plugin in `plugins`. It adds a compact **Квота** popover button to the composer controls and a **Quota** action to the session panel menu. The popover reads provider snapshots, displays remaining percentages and reset times, and links to the full report. Labels and reset times are formatted in Russian.
 
 This plugin uses the [experimental OpenCode Desktop GUI plugin API](https://opencode.ai/docs/build/plugins/gui).
